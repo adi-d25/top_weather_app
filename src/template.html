@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Weather App</title>
+
+        <!-- <link rel="stylesheet" href="index.css" /> -->
+    </head>
+    <body>
+        <header class="weather-header">
+            <h1 class="app-title">Weather App</h1>
+
+            <div class="search-section">
+                <form id="location-form">
+                    <input
+                        type="text"
+                        id="ipLocation"
+                        placeholder="Enter location..."
+                        required
+                    />
+                    <button type="submit">Search</button>
+                </form>
+
+                <button class="unit-toggle" id="unit-toggle">°F</button>
+            </div>
+        </header>
+
+        <div class="container">
+            <div class="weather-card">
+                <div class="main-content">
+                    <div class="left-content">
+                        <p class="location-name">London</p>
+                        <p class="location-temp">9°C</p>
+                        <p class="condition-text">Clear</p>
+                    </div>
+                    <div class="right-content">
+                        <p class="weather-emoji">☁️</p>
+                    </div>
+                </div>
+
+                <div class="extra-conditions">
+                    <div class="condition-item">
+                        <span class="condition-label">Wind</span>
+                        <span class="condition-value" id="windSpeed"
+                            >0 km/h</span
+                        >
+                    </div>
+                    <div class="condition-item">
+                        <span class="condition-label">Humidity</span>
+                        <span class="condition-value" id="humidity">90%</span>
+                    </div>
+                    <div class="condition-item">
+                        <span class="condition-label">Feels like</span>
+                        <span class="condition-value" id="feelsLike">7°C</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script type="module" src="scripts/index.js"></script>
+    </body>
+</html>

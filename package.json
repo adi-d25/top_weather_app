@@ -1,0 +1,28 @@
+{
+    "name": "top_weather_app",
+    "version": "1.0.0",
+    "description": "A weather app built using HTML, vanilla JS and CSS",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/adi-d25/top_weather_app.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/adi-d25/top_weather_app/issues"
+    },
+    "homepage": "https://github.com/adi-d25/top_weather_app#readme",
+    "devDependencies": {
+        "css-loader": "^7.1.2",
+        "html-loader": "^5.1.0",
+        "html-webpack-plugin": "^5.6.5",
+        "style-loader": "^4.0.0",
+        "webpack-cli": "^6.0.1",
+        "webpack-dev-server": "^5.2.2"
+    }
+}
